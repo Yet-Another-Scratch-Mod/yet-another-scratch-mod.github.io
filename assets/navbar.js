@@ -221,6 +221,15 @@
                 <i data-lucide="plus-circle" class="w-4 h-4 text-white"></i>
                 <span>Create</span>
             </a>
+            <!-- Right-aligned options -->
+            <div class="ml-auto flex gap-4">
+            <a
+                href="https://cattymod.app"
+                class="flex items-center gap-2 rounded-md px-3 py-1.5 text-sm font-semibold text-white transition-colors hover:bg-white/10"
+            >
+                <i data-lucide="scratch-blocks" class="w-4 h-4 text-white"></i>
+                <span>Try CattyMod</span>
+            </a>
 
             </div>
         </nav>
